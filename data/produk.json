@@ -1,0 +1,42 @@
+[
+  {
+    "kode": "P001",
+    "nama": "Beras 5 kg",
+    "harga": 72000
+  },
+  {
+    "kode": "P002",
+    "nama": "Minyak Goreng 1 L",
+    "harga": 18000
+  },
+  {
+    "kode": "P003",
+    "nama": "Gula Pasir 1 kg",
+    "harga": 17500
+  },
+  {
+    "kode": "P004",
+    "nama": "Telur 1 kg",
+    "harga": 29000
+  },
+  {
+    "kode": "P005",
+    "nama": "Mie Instan",
+    "harga": 3500
+  },
+  {
+    "kode": "P006",
+    "nama": "Air Mineral 600 ml",
+    "harga": 4000
+  },
+  {
+    "kode": "P007",
+    "nama": "Kopi Sachet",
+    "harga": 2000
+  },
+  {
+    "kode": "P008",
+    "nama": "Sabun Mandi",
+    "harga": 5500
+  }
+]
